@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alish — My Little Universe</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+background: #090910;
+color: #eeeaf5;
+font-family: Georgia, serif;
+min-height: 100vh;
+}
+
+header {
+padding: 28px 20px;
+text-align: center;
+border-bottom: 1px solid #ffffff18;
+}
+
+.logo {
+font-size: 34px;
+letter-spacing: 12px;
+color: #e4c9ff;
+}
+
+nav {
+margin-top: 20px;
+display: flex;
+justify-content: center;
+gap: 24px;
+flex-wrap: wrap;
+}
+
+nav a {
+color: #b8a8c9;
+text-decoration: none;
+font-size: 13px;
+letter-spacing: 3px;
+}
+
+.hero {
+min-height: 75vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 30px 20px;
+background: radial-gradient(ellipse, #292039 0%, #090910 70%);
+}
+
+.hero h1 {
+font-size: clamp(55px, 15vw, 100px);
+letter-spacing: 15px;
+color: #e6d5ff;
+animation: appear 2s ease;
+}
+
+.hero p {
+color: #bdb1cb;
+margin-top: 25px;
+line-height: 2;
+letter-spacing: 2px;
+}
+
+.japanese {
+margin-top: 35px;
+color: #b89bd8;
+letter-spacing: 8px;
+}
+
+section {
+padding: 75px 22px;
+max-width: 850px;
+margin: auto;
+}
+
+h2 {
+color: #dfc5ff;
+font-size: 30px;
+font-weight: normal;
+margin-bottom: 25px;
+}
+
+section p {
+color: #b9b3c4;
+line-height: 2;
+}
+
+.dreams {
+display: grid;
+gap: 18px;
+margin-top: 30px;
+}
+
+.dream {
+padding: 23px;
+background: #ffffff08;
+border: 1px solid #ffffff15;
+border-radius: 12px;
+}
+
+.dream h3 {
+color: #dec4ff;
+margin-bottom: 12px;
+font-weight: normal;
+}
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 12px;
+}
+
+.photo {
+min-height: 150px;
+border: 1px solid #ffffff20;
+border-radius: 10px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: #9e91ad;
+background: #ffffff08;
+}
+
+footer {
+text-align: center;
+padding: 35px 15px;
+color: #857990;
+letter-spacing: 4px;
+border-top: 1px solid #ffffff15;
+}
+
+@keyframes appear {
+from { opacity: 0; transform: translateY(20px); }
+to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+<header>
+<div class="logo">ALISH.</div>
+<nav>
+<a href="#about">ABOUT</a>
+<a href="#dreams">DREAMS</a>
+<a href="#gallery">GALLERY</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>ALISH</h1>
+<p>Не пытайся понять мой мир.<br>
+Просто останься на мгновение.</p>
+<div class="japanese">私だけの世界</div>
+</div>
+
+<section id="about">
+<h2>About me</h2>
+<p>
+誰にも見せない - Не показываю никому
+</p>
+</section>
+
+<section id="dreams">
+<h2>My dreams</h2>
+<div class="dreams">
+<div class="dream">
+<h3>🌙 Quiet nights</h3>
+<p>Небо, музыка и тишина.</p>
+</div>
+<div class="dream">
+<h3>🗺️ New places</h3>
+<p>Мир, который ещё предстоит увидеть.</p>
+</div>
+<div class="dream">
+<h3>🎀 My own way</h3>
+<p>Жить в своём ритме.</p>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>My gallery</h2>
+<div class="gallery">
+<div class="photo">photo 01</div>
+<div class="photo">photo 02</div>
+<div class="photo">photo 03</div>
+<div class="photo">photo 04</div>
+</div>
+</section>
+
+<footer>
+ALISH · MY LITTLE UNIVERSE
+</footer>
+</body>
+</html>
